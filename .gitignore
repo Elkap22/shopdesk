@@ -1,0 +1,15 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Local backups exported from the app
+shopdesk-backup-*.json
+
+# Claude local settings
+.claude/
